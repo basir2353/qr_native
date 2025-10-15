@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Scanner Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .test-qr {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .qr-code {
+            margin: 20px 0;
+        }
+        .instructions {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .instructions h3 {
+            margin-top: 0;
+            color: #1976d2;
+        }
+        .instructions ol {
+            margin: 10px 0;
+        }
+        .instructions li {
+            margin: 8px 0;
+        }
+        .test-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .test-link {
+            background: #2196f3;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .test-link:hover {
+            background: #1976d2;
+        }
+        .status {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .status h4 {
+            margin-top: 0;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 QR Scanner Test Page</h1>
+        
+        <div class="status">
+            <h4>⚠️ Important Setup Instructions</h4>
+            <p>Make sure you're running the React app with HTTPS for camera access to work properly.</p>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to Test the QR Scanner:</h3>
+            <ol>
+                <li><strong>Start the React app with HTTPS:</strong>
+                    <br><code>npm run start:https</code>
+                    <br>Or visit: <code>https://localhost:3000</code>
+                </li>
+                <li><strong>Open the scanner app</strong> in another tab/window</li>
+                <li><strong>Click "Start Scanning"</strong> in the scanner app</li>
+                <li><strong>Point your camera</strong> at any of the QR codes below</li>
+                <li><strong>Or use the "Upload Image"</strong> feature to test with saved QR codes</li>
+            </ol>
+        </div>
+        
+        <div class="test-qr">
+            <h3>Test QR Codes</h3>
+            
+            <div class="qr-code">
+                <h4>YouTube Video</h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.youtube.com/watch?v=dQw4w9WgXcQ" alt="YouTube QR Code">
+                <p><strong>Content:</strong> https://www.youtube.com/watch?v=dQw4w9WgXcQ</p>
+            </div>
+            
+            <div class="qr-code">
+                <h4>Google Search</h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.google.com" alt="Google QR Code">
+                <p><strong>Content:</strong> https://www.google.com</p>
+            </div>
+            
+            <div class="qr-code">
+                <h4>Simple Text</h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=Hello%20World%20from%20QR%20Scanner!" alt="Text QR Code">
+                <p><strong>Content:</strong> Hello World from QR Scanner!</p>
+            </div>
+            
+            <div class="qr-code">
+                <h4>Phone Number</h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=tel:+1234567890" alt="Phone QR Code">
+                <p><strong>Content:</strong> tel:+1234567890</p>
+            </div>
+            
+            <div class="qr-code">
+                <h4>Email</h4>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=mailto:test@example.com" alt="Email QR Code">
+                <p><strong>Content:</strong> mailto:test@example.com</p>
+            </div>
+        </div>
+        
+        <div class="test-links">
+            <a href="https://localhost:3000" class="test-link" target="_blank">Open Scanner App</a>
+            <a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=Test%20QR%20Code" class="test-link" target="_blank">Generate Custom QR</a>
+        </div>
+        
+        <div class="instructions">
+            <h3>Troubleshooting:</h3>
+            <ul>
+                <li><strong>Camera not working?</strong> Make sure you're using HTTPS (https://localhost:3000)</li>
+                <li><strong>Permission denied?</strong> Click the camera icon in your browser's address bar and allow camera access</li>
+                <li><strong>Scanner not detecting?</strong> Try different lighting, hold the QR code steady, or use the file upload option</li>
+                <li><strong>Still not working?</strong> Check the browser console for error messages</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
